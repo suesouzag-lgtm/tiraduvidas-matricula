@@ -1,0 +1,15 @@
+{
+  "name": "Tira-dúvidas da Matrícula 2027 - IFNMG Teófilo Otoni",
+  "short_name": "Matrícula IFNMG",
+  "description": "Dúvidas sobre a matrícula on-line 2027 do IFNMG Campus Teófilo Otoni",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3ef",
+  "theme_color": "#2f9e41",
+  "lang": "pt-BR",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
